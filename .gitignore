@@ -1,0 +1,31 @@
+# Python / 虚拟环境
+.venv/
+__pycache__/
+*.pyc
+
+# 大数据 / 权重 / 缓存（体积大，不入库）
+cache/
+datasets/
+outputs/
+sim_assets/
+
+# 上游 SO-ARM100：只保留仿真模型，CAD（STL/STEP，约 240MB）不入库
+SO-ARM100/*
+!SO-ARM100/Simulation/
+!SO-ARM100/Simulation/**
+
+# 日志：只保留操作日志与诊断脚本
+logs/*
+!logs/OPERATIONS.md
+!logs/diagnostics/
+!logs/diagnostics/**
+*.npz
+
+# 运行时文件
+logs/PAUSE
+logs/TRAIN_ALERT.txt
+.claude/settings.local.json
+
+# 系统文件
+Thumbs.db
+.DS_Store

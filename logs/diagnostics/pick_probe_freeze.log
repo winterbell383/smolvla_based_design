@@ -1,0 +1,4 @@
+W1121 09:55:09.925000 19792 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[sim_scene] 夹爪垫片: fixed_face_z=+0.0000 moving_face_z=+0.0158 (site 坐标)
+[probe] 夹爪力矩上限改为 ±1.00 N·m
+[09:55:10] 加载微调权重: D:\smolvla_work\outputs\smolvla_so101\checkpoints\006000\pretrained_model
