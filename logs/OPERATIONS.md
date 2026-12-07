@@ -615,3 +615,19 @@
     `logs/gui_shot_cam3.png`（最终无穿模）、`logs/gui_shot_camcycle.png`（近距离）。
 - 注意：新场景物理与现有 100 条演示（noslip=0、旧 solimp、垫片 0°、kv=2.731）不同口径；
   再采集数据前先决定是否保持当前物理，避免新旧混合。
+
+## 2026-12-07
+
+### 建仓与工程化
+
+- 项目确认为毕业设计课题。
+- `git init`（默认分支 `main`），首次提交 `13ecbf3`：116 个文件 / 24MB。
+  远程 `https://github.com/winterbell383/smolvla_based_design`（public）。
+- `.gitignore` 排除 `outputs/`（权重/checkpoint）、`datasets/`、`cache/`、`.venv/`、
+  `sim_assets/`、`logs/*`（仅放行 `OPERATIONS.md` 与 `diagnostics/`）。
+  `SO-ARM100/` 只保留 `Simulation/`（23MB 模型资源），STL/STEP CAD 不入库。
+- `.gitattributes` 固定 `*.bat` 为 CRLF、`*.py`/`*.md`/`*.xml` 为 LF。
+- GitHub HTTPS 直连被重置（`api.github.com` 正常），改用 SSH：生成
+  `~/.ssh/github_smolvla_ed25519`（无口令）并注册到 GitHub，仓库级配置
+  `core.sshCommand` 指定该 key；`git push -u origin main` 成功。
+- 后续约定：权重、数据集、缓存不进 git；需要留存的实验结论写进本文件。
