@@ -26,6 +26,11 @@ logs/PAUSE
 logs/TRAIN_ALERT.txt
 .claude/settings.local.json
 
+# orchestration 运行时
+orchestration/gpu.lock
+orchestration/reports/*.cli.json
+orchestration/reports/*.log
+
 # 系统文件
 Thumbs.db
 .DS_Store
